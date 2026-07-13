@@ -2,5 +2,16 @@
   "db": {
     "name": "db",
     "connector": "memory"
+  },
+  "MongoDB": {
+    "host": "${MONGODB_HOST}",
+    "port": "${MONGODB_PORT}",
+    "database": "${MONGODB_DBNAME}",
+    "user": "${MONGODB_USER}",
+    "password": "${MONGODB_PASS}",
+    "url": "${MONGODB_URL}",
+    "name": "MongoDB",
+    "connector": "mongodb",
+    "authSource": "${MONGODB_AUTHSRC}"
   }
 }
