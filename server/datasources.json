@@ -6,11 +6,11 @@
   "MongoDB": {
     "host": "${MONGODB_HOST}",
     "port": "${MONGODB_PORT}",
-    "database": "${MONGODB_DBNAME}",
-    "user": "${MONGODB_USER}",
-    "password": "${MONGODB_PASS}",
     "url": "${MONGODB_URL}",
+    "database": "${MONGODB_DBNAME}",
+    "password": "${MONGODB_PASS}",
     "name": "MongoDB",
+    "user": "${MONGODB_USER}",
     "connector": "mongodb",
     "authSource": "${MONGODB_AUTHSRC}"
   }
